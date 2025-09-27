@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Organizador Semanal Pro",
+    "slug": "organizador-semanal-pro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#667eea"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.organizadorsemanal.app",
+      "buildNumber": "1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#667eea"
+      },
+      "package": "com.organizadorsemanal.app",
+      "versionCode": 1,
+      "compileSdkVersion": 35,
+      "targetSdkVersion": 35,
+      "minSdkVersion": 28,
+      "permissions": [],
+      "gradle": {
+        "version": "9.1.0"
+      },
+      "kotlinVersion": "2.0.20"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [],
+    "extra": {
+      "eas": {
+        "projectId": "organizador-semanal-pro-uuid"
+      }
+    }
+  }
+}
